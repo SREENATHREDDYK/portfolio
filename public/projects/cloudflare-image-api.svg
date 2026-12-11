@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%"><stop offset="0" stop-color="#2a0710"/><stop offset="1" stop-color="#08060a"/></radialGradient>
+    <linearGradient id="box" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff" stop-opacity=".12"/><stop offset="1" stop-color="#ff1b45" stop-opacity=".08"/></linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="8"/></filter>
+    <marker id="ar" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M1 1 L10 6 L1 11 Z" fill="#ff1b45"/></marker>
+  </defs>
+  <rect width="1440" height="900" fill="url(#bg)"/>
+  <g stroke="#ff1b45" stroke-opacity=".08"><path d="M0 150H1440M0 300H1440M0 450H1440M0 600H1440M0 750H1440M180 0V900M360 0V900M540 0V900M720 0V900M900 0V900M1080 0V900M1260 0V900"/></g>
+  <text x="720" y="110" text-anchor="middle" fill="#fff" font-size="54" font-weight="800" letter-spacing="-1">Cloudflare Image API</text>
+  <text x="720" y="158" text-anchor="middle" fill="#b8b8b8" font-size="24">RESTful image uploads &amp; operations on Cloudflare R2</text>
+
+  <!-- client -->
+  <g transform="translate(90,330)">
+    <rect width="270" height="240" rx="26" fill="url(#box)" stroke="#fff" stroke-opacity=".22" stroke-width="2"/>
+    <text x="135" y="105" text-anchor="middle" fill="#ff1b45" font-size="22" font-weight="700" letter-spacing="3">CLIENT</text>
+    <text x="135" y="150" text-anchor="middle" fill="#fff" font-size="26" font-weight="600">App / Browser</text>
+    <text x="135" y="188" text-anchor="middle" fill="#b8b8b8" font-size="20">HTTP requests</text>
+  </g>
+  <!-- api -->
+  <g transform="translate(585,300)">
+    <rect x="-8" y="-8" width="286" height="316" rx="34" fill="#ff1b45" opacity=".35" filter="url(#glow)"/>
+    <rect width="270" height="300" rx="26" fill="url(#box)" stroke="#ff1b45" stroke-opacity=".75" stroke-width="2.5"/>
+    <text x="135" y="62" text-anchor="middle" fill="#ff1b45" font-size="22" font-weight="700" letter-spacing="3">NODE.JS REST API</text>
+    <g font-size="24" fill="#fff" font-weight="600" text-anchor="middle">
+      <rect x="30" y="92" width="210" height="48" rx="14" fill="#000" fill-opacity=".45" stroke="#fff" stroke-opacity=".18"/><text x="135" y="125">Image upload</text>
+      <rect x="30" y="156" width="210" height="48" rx="14" fill="#000" fill-opacity=".45" stroke="#fff" stroke-opacity=".18"/><text x="135" y="189">Image operations</text>
+      <rect x="30" y="220" width="210" height="48" rx="14" fill="#000" fill-opacity=".45" stroke="#fff" stroke-opacity=".18"/><text x="135" y="253">Image retrieval</text>
+    </g>
+  </g>
+  <!-- r2 -->
+  <g transform="translate(1080,330)">
+    <rect width="270" height="240" rx="26" fill="url(#box)" stroke="#fff" stroke-opacity=".22" stroke-width="2"/>
+    <text x="135" y="105" text-anchor="middle" fill="#ff1b45" font-size="22" font-weight="700" letter-spacing="3">STORAGE</text>
+    <text x="135" y="150" text-anchor="middle" fill="#fff" font-size="28" font-weight="700">Cloudflare R2</text>
+    <text x="135" y="188" text-anchor="middle" fill="#b8b8b8" font-size="20">Cloudflare APIs</text>
+  </g>
+  <!-- arrows -->
+  <g stroke="#ff1b45" stroke-width="3.5" fill="none" marker-end="url(#ar)" stroke-linecap="round">
+    <path d="M365 420 H575"/><path d="M860 420 H1070"/>
+  </g>
+  <g stroke="#ff1b45" stroke-opacity=".55" stroke-width="3" fill="none" marker-end="url(#ar)" stroke-dasharray="8 8" stroke-linecap="round">
+    <path d="M1070 500 H860"/><path d="M575 500 H365"/>
+  </g>
+  <text x="470" y="400" text-anchor="middle" fill="#fff" font-size="20" font-weight="600">upload</text>
+  <text x="965" y="400" text-anchor="middle" fill="#fff" font-size="20" font-weight="600">store</text>
+  <text x="965" y="535" text-anchor="middle" fill="#b8b8b8" font-size="20">retrieve</text>
+  <text x="470" y="535" text-anchor="middle" fill="#b8b8b8" font-size="20">image</text>
+
+  <!-- jest -->
+  <g transform="translate(520,690)">
+    <rect width="400" height="64" rx="32" fill="url(#box)" stroke="#fff" stroke-opacity=".22" stroke-width="2"/>
+    <circle cx="40" cy="32" r="9" fill="#ff1b45"/>
+    <text x="68" y="41" fill="#fff" font-size="24" font-weight="600">Tested with Jest</text>
+  </g>
+  <text x="720" y="850" text-anchor="middle" fill="#6d6d6d" font-size="18" letter-spacing="2">ARCHITECTURE ILLUSTRATION · NOT A SCREENSHOT</text>
+</svg>
